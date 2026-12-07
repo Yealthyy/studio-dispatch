@@ -1,0 +1,1 @@
+"""CPU-only fault suite."""

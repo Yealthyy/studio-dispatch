@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.test-tmp/
+var/
+runs/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.lock
+*.owners.json
+.DS_Store
+Thumbs.db
